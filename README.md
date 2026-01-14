@@ -1,6 +1,6 @@
-Návrhový vzor
-Na základě analýzy požadavků byl identifikován a implementován návrhový **vzor Composite**.
-Tento vzor je ideální pro situace, kdy potřebujeme reprezentovat hierarchie část-celek. Umožňuje klientům přistupovat k jednotlivým objektům i k jejich složeninám (kompozicím) stejným způsobem.
+Na základě požadavků byl identifikován a implementován návrhový **vzor Composite**.
+Tento vzor je ideální pro situace, kdy potřebujeme reprezentovat hierarchie část-celek. 
+Umožňuje klientům přistupovat k jednotlivým objektům i k jejich složeninám (kompozicím) stejným způsobem.
 
 **Popis implementace**
 skládá se tří částí:
